@@ -55,6 +55,7 @@ Supported by most modern terminals, 24-bit true color allows you to specify exac
 Example:
 ```bash
 echo -e "\e[38;2;255;0;0mThis is bright red text\e[0m"
+```
 
 - `38` for foreground, 48 for background.
 - `<R>`, `<G>`, `<B>` represent red, green, and blue values (0–255).
