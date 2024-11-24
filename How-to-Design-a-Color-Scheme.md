@@ -4,8 +4,7 @@ This page describes what you should take into account when designing a terminal 
 
 There are many more comprehensive resources on the internet that describe how to make aesthetically pleasing color schemes using different color models (e.g. [Let's Create a Terminal Color Scheme](https://hamvocke.com/blog/lets-create-a-terminal-color-scheme/)) . This wiki page describes the simple approach that is used in the color palette generate feature of my color scheme creator tool.
 
-### Note
-The the numbers used to describe colors on this page are using hexadecimal representation, e.g `0xFF` in hexadecimal is equivalent to `255` in decimal. Hexadecimal representation is often indicated with the prefix `0x`.
+**Note:** The the numbers used to describe colors on this page are using hexadecimal representation, e.g `0xFF` in hexadecimal is equivalent to `255` in decimal. Hexadecimal representation is often indicated with the prefix `0x`.
 
 ---
 ## Background
@@ -34,10 +33,16 @@ Hue        | The color on the color wheel
 Saturation | The vibrancy of a color, e.g. baby blue is less saturated than royal blue
 Value      | The lightness of a color, e.g. baby blue has a greater value than midnight blue
 
+**Note:** Color scheme theme files that
+ are read by most terminal programs use the RGB over HSV representation of colors.
+
 ## Value
-Color scheme theme files that are read by most terminal programs use the RGB over HSV representation of colors. The *value* of a color is determined by the highest value between red, green, and blue used to describe a color.
+
+The *value* of a color is determined by the highest value between red, green, and blue used to describe a color.
 
 For example, if a color is defined by
+
+![delete](https://github.com/user-attachments/assets/148dbe7c-9e4c-4dd4-84a9-26632d85de4f)
 
 ```
 Red:   0xD7
@@ -51,14 +56,14 @@ So, a sample palette of regular colors might look like this:
 
 Color     | Red | Green | Blue
 -|-|-|-
-`black`   | ``  | ``    | ``
-`red`     | ``  | ``    | ``
-`green`   | ``  | ``    | ``
-`yellow`  | ``  | ``    | ``
-`blue`    | ``  | ``    | ``
-`magenta` | ``  | ``    | ``
-`cyan`    | ``  | ``    | ``
-`white`   | ``  | ``    | ``
+`black`   | `5F`  | `5F`    | `5F`
+`red`     | `D7`  | `5F`    | `5F`
+`green`   | `5F`  | `D7`    | `5F`
+`yellow`  | `D7`  | `D7`    | `5F`
+`blue`    | `5F`  | `5F`    | `D7`
+`magenta` | `D7`  | `5F`    | `D7`
+`cyan`    | `5F`  | `D7`    | `D7`
+`white`   | `5F`  | `5F`    | `5F`
 
 ## Saturation
 
