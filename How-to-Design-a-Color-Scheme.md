@@ -4,10 +4,13 @@ This page describes what you should take into account when designing a terminal 
 
 There are many more comprehensive resources on the internet that describe how to make aesthetically pleasing color schemes using different color models (e.g. [Let's Create a Terminal Color Scheme](https://hamvocke.com/blog/lets-create-a-terminal-color-scheme/)) . This wiki page describes the simple approach that is used in the color palette generate feature of my color scheme creator tool.
 
+### Note
+The the numbers used to describe colors on this page are using hexadecimal representation, e.g `0xFF` in hexadecimal is equivalent to `255` in decimal. Hexadecimal representation is often indicated with the prefix `0x`.
+
 ---
 ## Background
 
-The 16 colors are "regular" and "bright" versions of:
+There are 16 terminal colors, "regular" and "bright" versions of:
 - Black
 - Red
 - Green
@@ -17,7 +20,65 @@ The 16 colors are "regular" and "bright" versions of:
 - Cyan
 - White
 
-The ANSI color codes for each of these colors are listed below. The numbers listed for each column correspond with "regular" and "bright" colors, respectively. E.g. the ANSI 16 color codes for regular red and bright red are `31` and `91` respectively.
+
+
+---
+## Guidelines
+
+There should be an appropriate level of contrast between the foreground (text) color and background color. In addition, the saturation and value levels for the set of regular colors should be the same. Similarly, the saturation and value levels for the set of bright colors should be the same.
+
+The contrast between two colors are determined by hue, saturation, and value where:
+Term | Definition
+-|-
+Hue        | The color on the color wheel
+Saturation | The vibrancy of a color, e.g. baby blue is less saturated than royal blue
+Value      | The lightness of a color, e.g. baby blue has a greater value than midnight blue
+
+## Value
+Color scheme theme files that are read by most terminal programs use the RGB over HSV representation of colors. The *value* of a color is determined by the highest value between red, green, and blue used to describe a color.
+
+For example, if a color is defined by
+
+```
+Red:   0xD7
+Green: 0x5F
+Blue:  0xAF
+```
+
+Red has the **highest** number and it will determine the value of the color.
+
+So, a sample palette of regular colors might look like this:
+
+Color     | Red | Green | Blue
+-|-|-|-
+`black`   | ``  | ``    | ``
+`red`     | ``  | ``    | ``
+`green`   | ``  | ``    | ``
+`yellow`  | ``  | ``    | ``
+`blue`    | ``  | ``    | ``
+`magenta` | ``  | ``    | ``
+`cyan`    | ``  | ``    | ``
+`white`   | ``  | ``    | ``
+
+## Saturation
+
+The in an RGB representation of a color, the saturation is determined by the smallest value of the red, green and blue components of a color.
+
+For example, if a color is defined by
+
+```
+Red:   0xD7
+Green: 0x5F
+Blue:  0xAF
+```
+
+Blue has the **lowest** number and it will determine the value of the color.
+
+---
+
+## ANSI Color Code Reference
+
+The ANSI color codes for each of 16 terminal colors are listed below. The numbers listed for each column correspond with "regular" and "bright" colors, respectively. E.g. the ANSI 16 color codes for regular red and bright red are `31` and `91` respectively.
 
 Color     | ANSI 16    | ANSI 256
 -|-|-
@@ -29,32 +90,3 @@ Color     | ANSI 16    | ANSI 256
 `magenta` | `35`, `95` | `5`, `13`
 `cyan`    | `36`, `96` | `6`, `14`
 `white`   | `37`, `97` | `7`, `15`
-
----
-## Guidelines
-
-Per my guidelines, there should be an appropriate level of contrast between the foreground (text) color and background color. In addition, (with the exception of white and black) the saturation and value levels for the set of regular colors should be the same. Similarly, the saturation and value levels for the set of bright colors should be the same.
-
-The contrast between two colors are determined by hue, saturation, and value where:
-Term | Definition
--|-
-Hue        | The color on the color wheel
-Saturation | The vibrancy of a color, e.g. baby blue is less saturated than royal blue
-Value      | The lightness of a color, e.g. baby blue has a greater value than midnight blue
-
-## Value
-Color scheme theme files that are read by most terminal programs use the RGB over HSV representation colors. The value of a color is determined by the highest value between the red, green, and blue values used to describe a color.
-
-For example, if a color is defined by
-
-```
-Red:   0xD7
-Green: 0x5F
-Blue:  0xAF
-```
-
-The value of red will determine the value of the color.
-
-## Saturation
-
-To make a cohesive terminal color scheme, the values of all regular colors should be the same, and the values of all bright colors should be the same.
