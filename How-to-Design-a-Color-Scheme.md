@@ -77,7 +77,7 @@ Green: 0x5F
 Blue:  0xAF
 ```
 
-Blue has the **lowest** number and it will determine the value of the color.
+Blue has the **lowest** number and it will determine the saturation of the color.
 
 ---
 
