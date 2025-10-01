@@ -28,6 +28,8 @@ C:\Users\<username>\vimfiles\colors
 
 ## Highlight Syntax Options
 
+For more information on Vim syntax highlighting, visit [this page](https://vimhelp.org/syntax.txt.html#:highlight).
+
 ## Common Highlight Groups
 
 ### 1. UI Elements
