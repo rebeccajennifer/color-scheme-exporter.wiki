@@ -9,8 +9,8 @@ This page includes information about color schemes in Vim. Vim color schemes use
 Installed color schemes live here:
 
 ```bash
-# ## here indicates the vim version, e.g. vim80, vim91
-/usr/share/vim/vim##/colors
+# XX here indicates the vim version, e.g. vim80, vim91
+/usr/share/vim/vimXX/colors
 ```
 
 User created themes go here:
