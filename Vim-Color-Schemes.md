@@ -1,6 +1,6 @@
 # Vim Color Schemes
 
-This page includes information about color schemes in Vim.
+This page includes information about color schemes in Vim. Vim color schemes use the extension `.vim`.
 
 ## Color Scheme Paths
 
@@ -8,21 +8,23 @@ This page includes information about color schemes in Vim.
 
 Installed color schemes live here:
 
-```
-/usr/share/vim/vim80/colors
+```bash
+# ## here indicates the vim version, e.g. vim80, vim91
+/usr/share/vim/vim##/colors
 ```
 
 User created themes go here:
 
-```
+```bash
 ~/.vim/colors/
 ```
 
 ### Windows
 
-User created themes go here:
+User created themes for gVim go here:
 
 ```
+# Create this directory if it does not exist
 C:\Users\<username>\vimfiles\colors
 ```
 
