@@ -7,7 +7,7 @@ All 256 colors are listed [here](https://htmlpreview.github.io/?https://github.c
 All of the ANSI 256 colors are listed below. Note that numbers are represented in hexadecimal.
 
 ```
-All combinations of
+All combinations of the following values.
 
 00
 5F
@@ -16,36 +16,9 @@ AF
 D7
 FF
 
-6 ^ 3 = 216
-________________________________________________________________
+Color count: 216 = 6^3
 
- 0 000000 (repeated)
- 1 800000
- 2 008000
- 3 808000
- 4 000080
- 5 008080
- 6 800080
- 7 c0c0c0
-
-+ 8 = 224
-
-________________________________________________________________
-
-Colors  9 - 15 are repeated
-
- 8 808080
- 9 FF0000
-10 00FF00
-11 FFFF00
-12 0000FF
-13 00FFFF
-14 FF00FF
-15 FFFFFF
-
-+ 8 = 232
-________________________________________________________________
-
+---------
 Greyscale
 
 080808
@@ -74,5 +47,30 @@ a8a8a8
 8a8a8a
 808080
 
-+ 24 = 256
+Color count: 24
+
+---------
+
+216 + 24 = 240 colors
 ```
+
+The additional 16 colors are from your System colors that you can usually set in your terminal profile. These colors might be repeated from the other 240 colors listed. The default system colors are often:
+
+ANSI Code | RGB Hex Value
+-|-
+` 0` | `000000`
+` 1` | `800000`
+` 2` | `008000`
+` 3` | `808000`
+` 4` | `000080`
+` 5` | `008080`
+` 6` | `800080`
+` 7` | `c0c0c0`
+` 8` | `808080`
+` 9` | `FF0000`
+`10` | `00FF00`
+`11` | `FFFF00`
+`12` | `0000FF`
+`13` | `00FFFF`
+`14` | `FF00FF`
+`15` | `FFFFFF`
