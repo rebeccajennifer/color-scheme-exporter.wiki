@@ -1,6 +1,6 @@
 # ANSI 256 Color List
 
-All 256 colors are listed [here](https://htmlpreview.github.io/?https://raw.githubusercontent.com/rebeccajennifer/color-scheme-creator/blob/color-table/ansi256-color-table.html).
+All 256 colors are listed [here](https://htmlpreview.github.io/?https://github.com/rebeccajennifer/color-scheme-creator/blob/main/ansi256-color-table.html).
 
 ## RGB Value Combinations
 
