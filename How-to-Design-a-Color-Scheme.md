@@ -2,7 +2,7 @@
 
 This page describes what you should take into account when designing a terminal color scheme. The guidelines here are based on my own experiences and preferences.
 
-There are many more comprehensive resources on the internet that describe how to make aesthetically pleasing color schemes using different color models (e.g. [Let's Create a Terminal Color Scheme](https://hamvocke.com/blog/lets-create-a-terminal-color-scheme/)) . This wiki page describes the simple approach that is used in the color palette generate feature of my color scheme creator tool.
+There are many more comprehensive resources on the internet that describe how to make aesthetically pleasing color schemes using different color models (e.g. [Let's Create a Terminal Color Scheme](https://hamvocke.com/blog/lets-create-a-terminal-color-scheme/)).
 
 **Note:** The the numbers used to describe colors on this page are using hexadecimal representation, e.g `0xFF` in hexadecimal is equivalent to `255` in decimal. Hexadecimal representation is often indicated with the prefix `0x`.
 
@@ -19,9 +19,8 @@ There are 16 terminal colors, "regular" and "bright" versions of:
 - Cyan
 - White
 
-
-
 ---
+
 ## Guidelines
 
 There should be an appropriate level of contrast between the foreground (text) color and background color. In addition, the saturation and value levels for the set of regular colors should be the same. Similarly, the saturation and value levels for the set of bright colors should be the same.
@@ -42,7 +41,7 @@ The *value* of a color is determined by the highest value between red, green, an
 
 For example, if a color is defined by
 
-![delete](https://github.com/user-attachments/assets/148dbe7c-9e4c-4dd4-84a9-26632d85de4f)
+<img width="299" height="38" alt="image" src="https://github.com/user-attachments/assets/44a50b3a-8f66-449c-8eb8-d6555b3c1897" />
 
 ```
 Red:   0xD7
