@@ -1,5 +1,7 @@
 This page describes how to add a custom color theme.
 
+For a complete list of color theme properties, see [this page](https://code.visualstudio.com/api/references/theme-color)
+
 ## Custom Theme Tutorial
 
 ### File Location
