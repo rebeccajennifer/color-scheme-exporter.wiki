@@ -25,7 +25,7 @@ For a complete list of color theme properties, see [this page](https://code.visu
    touch ~/.vscode/extensions/my-color-themes/package.json
    ```
 
-1. Edit `package.json` to include this minimal information. In this example, we are assuming there to be two theme files, `my-theme-1.json` and `my-theme-2.json`. The `"label"` property `"My Theme 1 Display Name"` will be displayed in the color theme drop down menu in VS Code.
+1. Edit `package.json` to include this minimal information. In this example, we are assuming there to be two theme files, `my-dark-theme.json` and `my-light-theme.json`. The `"label"` property `"My Dark Theme"` will be displayed in the color theme drop down menu in VS Code.
 
    ```json
    { "name"          : "my-theme-pack"
@@ -36,20 +36,20 @@ For a complete list of color theme properties, see [this page](https://code.visu
    , "contributes"   :
    
      { "themes"      :
-       [ { "label"   : "My Theme 1 Display Name"
+       [ { "label"   : "My Dark Theme"
          , "uiTheme" : "vs-dark"
-         , "path"    : "./my-theme-1.json"
+         , "path"    : "./my-dark-theme.json"
          }
-       , { "label"   : "My Theme 2"
-         , "uiTheme" : "vs-dark"
-         , "path"    : "./my-theme-2.json"
+       , { "label"   : "My Light Theme"
+         , "uiTheme" : "vs"
+         , "path"    : "./my-light-theme.json"
          }
        ]
      }
    }
    ```
 
-1. In `~/.vscode/extensions/my-color-themes` include the files for`my-theme-1.json` and `my-theme-2.json`.
+1. In `~/.vscode/extensions/my-color-themes` include the files for`my-dark-theme.json` and `my-light-theme.json`.
 
 ### Minimal Color Theme File
 
@@ -58,12 +58,10 @@ This text is included in the minimal color theme file `my-theme-1.json`.
 ```json
 {
   "$schema"     : "vscode://schemas/color-theme"
-, "name"        : "My Theme 1"
-, "type"        : "dark"
 
 , "colors":
   { "editor.background"                 : "#1c1c1c"
-  , "editor.foreground"                 : "#afafaf"
+  , "editor.foreground"                 : "#c6c6c6"
   }
 
 , "tokenColors":
@@ -92,7 +90,7 @@ To load the theme, from the search bar type `>Color Theme` and select `Preferenc
 
 <img width="848" height="79" alt="image" src="https://github.com/user-attachments/assets/f58919b1-6bb2-4229-a8aa-e71912e53fea" />
 
-The theme `My Theme 1 Display Name` should now display in the drop down options.
+The theme `My Dark Theme` should now display in the drop down options.
 
 <img width="858" height="574" alt="image" src="https://github.com/user-attachments/assets/fab29706-631d-420d-8c4c-28f8b9c48815" />
 
@@ -106,7 +104,7 @@ You can also add the color theme to your `settings.json` file:
 
 ```json
 {
-  "workbench.colorTheme": "My Theme 1 Display Name"
+  "workbench.colorTheme": "My Dark Theme"
 }
 ```
 ---
